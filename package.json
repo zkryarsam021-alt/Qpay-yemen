@@ -36,6 +36,7 @@
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.57.4",
+    "@vercel/analytics": "^2.0.1",
     "i18next": "^26.4.2",
     "lucide-react": "^0.446.0",
     "qrcode.react": "^4.2.0",
